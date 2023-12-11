@@ -30,9 +30,9 @@ description: String, required\
 createdAt: Date                              <------- unless specified, it'll auto stores date in ms (to keep consistent, should unify a time format)\
 }
 
-**/prompt/[category]**(GET): _Dynamic routing_ where it returns a list of all prompts with the specified category\
+**/prompt/[category]**(GET): _Dynamic routing_ where it returns a list of all prompts with the specified category
 
-**/prompt/[user]**(GET): _Dynamic routing_ where it returns a list of all prompts created by the specified user.\
+**/prompt/[user]**(GET): _Dynamic routing_ where it returns a list of all prompts created by the specified user.
 
 
 
